@@ -1,0 +1,62 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+.nox
+
+# Environment variable files
+.env
+*.env
+
+# macOS specific
+.DS_Store
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs and test reports
+*.log
+*.out
+*.pid
+*.gz
+*.coverage
+coverage.xml
+*.lcov
+nosetests.xml
+test-results/
+
+# Compiled files
+build/
+dist/
+*.egg-info/
+
+# Minio-related
+minio_data/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# PyInstaller
+*.spec
+
+# mypy
+.mypy_cache/
+.dmypy.json
+
+# Pytest
+.pytest_cache/
+
+# Other common ignores
+*.sqlite3
